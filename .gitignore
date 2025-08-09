@@ -1,0 +1,9 @@
+*.DS_Store
+venv
+.idea
+.git
+__pycache__
+catboost_info
+/models
+/data
+/reports
